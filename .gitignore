@@ -1,3 +1,6 @@
+<<<<<<< HEAD
+/bin/
+=======
 # Compiled class file
 *.class
 
@@ -22,3 +25,4 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+>>>>>>> 68155b4c41577b95dc40c2d5c3a50427b440045b
