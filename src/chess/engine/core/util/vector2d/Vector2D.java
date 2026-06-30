@@ -1,4 +1,4 @@
-package chess.engine.util;
+package chess.engine.core.util.vector2d;
 
 public record Vector2D(int x, int y) {
 

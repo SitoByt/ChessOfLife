@@ -1,6 +1,6 @@
-package chess.engine.pieces;
+package chess.engine.core.pieces;
 
-import chess.engine.util.Vector2D;
+import chess.engine.core.util.vector2d.Vector2D;
 
 public enum Colour {
 	WHITE(new Vector2D(1,1)), 

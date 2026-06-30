@@ -1,10 +1,9 @@
-package chess.engine.util.history;
+package chess.engine.core.util.history;
 
-import chess.engine.board.Board;
-import chess.engine.pieces.Piece;
-import chess.engine.pieces.impl.King;
-import chess.engine.util.MovementType;
-import chess.engine.util.Vector2D;
+import chess.engine.core.board.Board;
+import chess.engine.core.pieces.Piece;
+import chess.engine.core.pieces.impl.King;
+import chess.engine.core.util.vector2d.Vector2D;
 
 public class Move {
 	private final Vector2D from;

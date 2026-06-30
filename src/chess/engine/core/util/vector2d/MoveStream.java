@@ -1,12 +1,12 @@
-package chess.engine.util;
+package chess.engine.core.util.vector2d;
 
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import chess.engine.board.Board;
-import chess.engine.pieces.Piece;
+import chess.engine.core.board.Board;
+import chess.engine.core.pieces.Piece;
 
 public class MoveStream {
 	private final Board board;

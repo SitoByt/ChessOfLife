@@ -1,4 +1,4 @@
-package chess.engine.board;
+package chess.engine.core.board;
 
 public class TileData  {
 	private boolean firstMoveFlag = false;

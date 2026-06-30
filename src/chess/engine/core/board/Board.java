@@ -1,10 +1,10 @@
-package chess.engine.board;
+package chess.engine.core.board;
 
 import java.util.List;
 
-import chess.engine.pieces.Colour;
-import chess.engine.pieces.Piece;
-import chess.engine.util.Vector2D;
+import chess.engine.core.pieces.Colour;
+import chess.engine.core.pieces.Piece;
+import chess.engine.core.util.vector2d.Vector2D;
 
 public class Board {
 	private final String name;
@@ -12,8 +12,9 @@ public class Board {
 	private final int width;
 	
 	private final Piece[][] board;
-	private int[][] controllMatrix;
 	private final TileData[][] tileDataMatrix;
+	
+	private int[][] controllMatrix;
 	
 	// construct Board
 	
@@ -123,4 +124,5 @@ public class Board {
 			}
 		}
 	}
+	
 }

@@ -1,13 +1,13 @@
-package chess.engine.pieces.impl;
+package chess.engine.core.pieces.impl;
 
 import java.util.List;
 
-import chess.engine.board.Board;
-import chess.engine.pieces.Colour;
-import chess.engine.pieces.Piece;
-import chess.engine.util.MoveStream;
-import chess.engine.util.Vector2D;
-import chess.engine.util.history.Move;
+import chess.engine.core.board.Board;
+import chess.engine.core.pieces.Colour;
+import chess.engine.core.pieces.Piece;
+import chess.engine.core.util.history.Move;
+import chess.engine.core.util.vector2d.MoveStream;
+import chess.engine.core.util.vector2d.Vector2D;
 
 public class Knight extends Piece {
 	
